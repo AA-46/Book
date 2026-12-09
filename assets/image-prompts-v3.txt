@@ -1,0 +1,32 @@
+Built-in image_gen.imagegen. New illustration prompts:
+
+EYES / watching-eyes.png:
+An isolated pair of unsettling humanlike eyes staring directly at the viewer,
+wide alert irises, dark weary eyelids, no face beyond eyes, no nose, no mouth,
+no head outline. Original pencil and charcoal occult marginal drawing for a
+medieval forbidden book, sparse distressed handdrawn linework, near-black
+graphite with ivory highlights, horizontally arranged eyes on genuinely
+transparent background. No text no frames no blood. Enough detail in irises
+for eerie gaze, eye pair centered with transparent padding. Not a photo.
+
+MERCHANT / merchant-demon.png:
+A rough occult ink marginal sketch on transparent background: a small uncanny
+shadow bird lying horizontally on its back, tiny hornlike feather tufts, two
+absurdly long humanlike claw hands reaching upward instead of feet, long pointed
+tail, faceless except one minuscule eye. Ragged charcoal black silhouette with
+white scratch marks, crude and ominous medieval notebook drawing, not polished
+logo, no text, no frame, generous transparent margins. Original demonic familiar
+for a deceptive merchant.
+
+THREADS / time-threads.png:
+Rough fine-line graphite and ink diagram of an impossible branching tree of
+time and space, tangled rootlike strands splitting into three main strands held
+together by three small knotted rings. Tiny featureless human silhouettes
+trapped along some threads. Asymmetric tangled slender filaments, sparse
+unfinished occult marginal sketch, no text, no labels, no digits, no buildings.
+Dark black and grey linework on truly transparent background, vertical
+composition, for a secret medieval manuscript. Unsettling but restrained,
+original drawing.
+
+MASTER / master-sketch.png:
+Replaced with user's supplied PNG, preserving the attached drawing unchanged.

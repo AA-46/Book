@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');const{createServer}=require('./server.cjs');
+(async()=>{const server=createServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
+const state=(id,page='map')=>({id,reader:id,color:'#b68af4',page,title:'Семь пределов',position:{side:0,x:.3,y:.5},torch:true});
+const post=async(room,s)=>{const r=await fetch(base+'/api/presence',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({room,state:s})});return{status:r.status,data:await r.json()}};
+try{assert.equal((await fetch(base+'/health')).status,200);assert.equal((await fetch(base+'/')).status,200);assert.equal((await fetch(base+'/server/server.cjs')).status,403);
+assert.equal((await post('room-one',state('Лира'))).data.peers.length,0);
+let b=await post('room-one',state('Каз'));assert.equal(b.data.peers[0].reader,'Лира');assert.equal(b.data.peers[0].torch,true);assert.equal(b.data.peers[0].position.x,.3);
+let a=await post('room-one',state('Лира','suleiman'));assert.equal(a.data.peers[0].reader,'Каз');
+assert.equal((await post('another-room',state('Григорий'))).data.peers.length,0);
+assert.equal((await post('room-one',{...state('bad'),position:{side:0,x:5,y:0}})).status,400);
+assert.equal((await post('room-one',{...state('bad'),color:'red;bad'})).status,400);
+console.log('PASS: static serving, server source denied, two-client presence, page/torch/coordinates, isolated rooms, rejected malformed input.');
+}finally{await new Promise(r=>server.close(r))}})().catch(e=>{console.error(e);process.exitCode=1});

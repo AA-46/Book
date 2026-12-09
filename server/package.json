@@ -1,0 +1,1 @@
+{"name":"lower-watch-presence","private":true,"version":"3.0.0","scripts":{"start":"node server.cjs","test":"node test.cjs"},"engines":{"node":">=20"}}

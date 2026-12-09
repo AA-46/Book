@@ -1,0 +1,15 @@
+Mode: built-in image_gen.imagegen
+File: flooded-garden.png
+
+Square antique illustrated fantasy field-guide engraving, sepia ink and pale
+teal washes on ivory book paper. A flooded underground botanical chamber below
+a vast dark water surface, submerged stone terraces and arched walls, on a
+central bed a single luminous closed aquatic flower bud with folded opaque
+dark blue petals, pale eyeless amphibious gardener monsters gently tending root
+beds by touch. One air pocket with a dry stone ledge under a broken arch in the
+upper corner, narrow underwater passages. The plant is biological, soft and
+living, NOT glass or crystal. Fine copperplate hatching, eerie but quiet secret
+underwater nursery. No text no numbers no frame no torn parchment, square
+illustration centered readable composition.
+
+garden-map.svg is an original code-drawn schematic, matching rooms А–Д in the book.

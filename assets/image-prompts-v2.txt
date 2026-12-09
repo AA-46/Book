@@ -1,0 +1,19 @@
+Generated with built-in image_gen.imagegen, version 2 artwork.
+
+MARID: Reference attachment used for water elemental anatomy. Antique copperplate
+engraving on ivory paper, massive wave-formed torso, huge liquid arms, almost
+faceless head, no human skin, no beard, no clothes, no jewelry. Lower body swirls
+into a round underground pool with short central stone pillar. Pale blue washes.
+File: marid-elemental.png
+
+MASTER: Sparse rough pencil and black ink sketch, transparent background.
+Extremely tall skinny formless entity with tiny indistinct head, elongated arms
+and fingers holding tangled threads of time and space. Tentative construction
+lines, no face, no cloak, no armor, no text. Invisible-ink book illustration.
+File: master-sketch.png
+
+SIGIL: User clock-symbol reference redrawn as isolated black hand-inked symbol
+on transparent background. Two rough concentric circles, inner broken crescent,
+central ring, one long hand upward and a shorter hand right, faint diagonal
+construction lines. No paper, letters, digits or watermark.
+File: master-sigil.png
